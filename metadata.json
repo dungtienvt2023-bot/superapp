@@ -1,0 +1,6 @@
+{
+  "name": "VietinBank e-Kiosk Bắc Phú Thọ",
+  "description": "Ứng dụng tương tác hỗ trợ khách hàng tại quầy giao dịch VietinBank Chi nhánh Bắc Phú Thọ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
